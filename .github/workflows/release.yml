@@ -57,5 +57,10 @@ jobs:
         run: |
           FLAGS=""
           if [ "${{ steps.version.outputs.prerelease }}" = "true" ]; then FLAGS="--prerelease"; fi
-          gh release create "$GITHUB_REF_NAME" artifacts/*.nupkg artifacts/*.snupkg \
-            --title "$GITHUB_REF_NAME" --generate-notes $FLAGS
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            # release was created in the GitHub UI: just attach the packages
+            gh release upload "$GITHUB_REF_NAME" artifacts/*.nupkg artifacts/*.snupkg --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" artifacts/*.nupkg artifacts/*.snupkg \
+              --title "$GITHUB_REF_NAME" --generate-notes $FLAGS
+          fi

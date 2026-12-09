@@ -26,6 +26,10 @@ Publishing uses NuGet Trusted Publishing, so no API key is stored anywhere.
    git push origin v0.1.0-preview.1
    ```
 
+   Or in the GitHub UI: **Releases → Draft a new release → Choose a tag** → type `v0.1.0-preview.1`
+   → **Create new tag on publish**, tick **Set as a pre-release**, **Publish release**.
+   The workflow then attaches the packages to that release.
+
 A tag with a hyphen (`-preview.1`, `-rc.1`) becomes a NuGet prerelease and a GitHub pre-release.
 
 Published versions cannot be deleted from nuget.org, only unlisted. Use preview versions until the
