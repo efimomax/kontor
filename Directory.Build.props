@@ -25,7 +25,10 @@
     <RepositoryUrl>https://github.com/efimomax/kontor</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageTags>lexware;lexoffice;lexware-office;accounting;buchhaltung;rechnung;xrechnung;e-rechnung;invoice;germany</PackageTags>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageReleaseNotes>https://github.com/efimomax/kontor/blob/main/CHANGELOG.md</PackageReleaseNotes>
+    <EnablePackageValidation>true</EnablePackageValidation>
+    <PackageTags>lexware;lexware-office;lexoffice;lexoffice-api;accounting;buchhaltung;rechnung;xrechnung;e-rechnung;e-invoicing;invoice;germany;sdk;api-client</PackageTags>
     <VersionPrefix>0.1.0</VersionPrefix>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
@@ -39,6 +42,7 @@
 
   <ItemGroup Condition="'$(IsPackable)' != 'false' AND $(MSBuildProjectDirectory.Contains('src'))">
     <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="\" Visible="false" />
+    <None Include="$(MSBuildThisFileDirectory)icon.png" Pack="true" PackagePath="\" Visible="false" />
   </ItemGroup>
 
 </Project>

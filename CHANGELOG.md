@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.1.0 — unreleased
+## 0.1.0-preview.1
+
+First preview. Verified against recorded API responses; not yet tested against a live Lexware Office account.
 
 - Client for all Lexware Office Public API endpoints on `api.lexware.io`
 - Token-bucket rate limiting per API key, retries for 429 and transient gateway errors

@@ -31,7 +31,7 @@ builder.Services.AddSingleton(new McpSettings(
         ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads", "Lexware")));
 
 var mcp = builder.Services
-    .AddMcpServer(o => o.ServerInfo = new() { Name = "kontor-lexware", Version = typeof(McpSettings).Assembly.GetName().Version?.ToString(3) ?? "0.1.0" })
+    .AddMcpServer(o => o.ServerInfo = new() { Name = "kontor-lexware", Version = ServerVersion() })
     .WithStdioServerTransport()
     .WithRequestFilters(filters => filters.AddCallToolFilter(next => async (context, cancellationToken) =>
     {
@@ -54,3 +54,9 @@ if (!readOnly)
 
 await builder.Build().RunAsync();
 return 0;
+
+static string ServerVersion() =>
+    typeof(McpSettings).Assembly
+        .GetCustomAttributes(typeof(System.Reflection.AssemblyInformationalVersionAttribute), false)
+        .OfType<System.Reflection.AssemblyInformationalVersionAttribute>()
+        .FirstOrDefault()?.InformationalVersion.Split('+')[0] ?? "0.0.0";

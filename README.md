@@ -3,6 +3,7 @@
 Typed .NET client for the **Lexware Office Public API** (formerly lexoffice), with an ASP.NET Core webhook endpoint and an MCP server.
 
 [![CI](https://github.com/efimomax/kontor/actions/workflows/ci.yml/badge.svg)](https://github.com/efimomax/kontor/actions/workflows/ci.yml)
+[![NuGet](https://img.shields.io/nuget/vpre/Kontor.Lexware.svg)](https://www.nuget.org/packages/Kontor.Lexware)
 
 | Package | What it does |
 |---|---|
@@ -27,8 +28,8 @@ Targets .NET 8 and .NET 10. Uses the current gateway `https://api.lexware.io`.
 ## Install
 
 ```bash
-dotnet add package Kontor.Lexware
-dotnet add package Kontor.Lexware.AspNetCore   # webhooks
+dotnet add package Kontor.Lexware --prerelease
+dotnet add package Kontor.Lexware.AspNetCore --prerelease   # webhooks
 ```
 
 Create an API key in Lexware Office under *Erweiterungen → Public API* (available from the XL plan).
@@ -187,7 +188,7 @@ Lexware waits at most 5 seconds for an answer and retries failed deliveries, so 
 Gives any MCP client access to questions such as *"Which invoices are overdue and by how much?"* or *"Prepare an invoice for Muster GmbH: 32 hours development at 95 €"*.
 
 ```bash
-dotnet tool install -g Kontor.Lexware.Mcp
+dotnet tool install -g Kontor.Lexware.Mcp --prerelease
 ```
 
 Client configuration:
