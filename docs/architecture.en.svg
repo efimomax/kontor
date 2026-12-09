@@ -1,0 +1,126 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1440' height='690' viewBox='0 0 1440 690'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M1 1L9 5L1 9' fill='none' stroke='#5B6470' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></marker></defs>
+<rect width='1440' height='690' rx='16' fill='#FFFFFF'/>
+<text x='30' y='44' font-size='22' font-weight='600' fill='#1F2328' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>How a request works</text>
+<text x='740' y='44' font-size='22' font-weight='600' fill='#1F2328' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Use cases</text>
+<rect x='30' y='70' width='310' height='56' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='185.0' y='98.0' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Your code calls the API</text>
+<rect x='370' y='70' width='310' height='56' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='525.0' y='98.0' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Your code reacts to an event</text>
+<rect x='30' y='166' width='310' height='70' rx='10' fill='#DCEAF7' stroke='#2F6FB0' stroke-width='1'/>
+<text x='185.0' y='191.55' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#0E3A66' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Client resources</text>
+<text x='185.0' y='210.45000000000002' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#0E3A66' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Contacts, Invoices, VoucherList…</text>
+<rect x='30' y='276' width='310' height='92' rx='10' fill='#DCEAF7' stroke='#2F6FB0' stroke-width='1'/>
+<text x='185.0' y='303.1' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#0E3A66' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Retries</text>
+<text x='185.0' y='322.0' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#0E3A66' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>429 and rate-limit 500: always</text>
+<text x='185.0' y='340.90000000000003' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#0E3A66' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>502–504: only GET, PUT, DELETE</text>
+<rect x='30' y='408' width='310' height='70' rx='10' fill='#DCEAF7' stroke='#2F6FB0' stroke-width='1'/>
+<text x='185.0' y='433.55' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#0E3A66' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Rate limiter</text>
+<text x='185.0' y='452.45' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#0E3A66' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2 requests/s per API key</text>
+<rect x='370' y='166' width='310' height='70' rx='10' fill='#DDF0E3' stroke='#2E8B57' stroke-width='1'/>
+<text x='525.0' y='191.55' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Your handler</text>
+<text x='525.0' y='210.45000000000002' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>ILexwareWebhookHandler</text>
+<rect x='370' y='276' width='310' height='92' rx='10' fill='#DDF0E3' stroke='#2E8B57' stroke-width='1'/>
+<text x='525.0' y='303.1' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Signature check</text>
+<text x='525.0' y='322.0' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>RSA-SHA512</text>
+<text x='525.0' y='340.90000000000003' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>forged → 401 response</text>
+<rect x='370' y='408' width='310' height='70' rx='10' fill='#DDF0E3' stroke='#2E8B57' stroke-width='1'/>
+<text x='525.0' y='433.55' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Webhook endpoint</text>
+<text x='525.0' y='452.45' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>MapLexwareWebhook</text>
+<rect x='30' y='518' width='310' height='56' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='185.0' y='536.55' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Lexware Office API</text>
+<text x='185.0' y='555.4499999999999' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>api.lexware.io</text>
+<rect x='370' y='518' width='310' height='56' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='525.0' y='546.0' text-anchor='middle' dominant-baseline='central' font-size='14' font-weight='600' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Lexware sends an event</text>
+<line x1='185.0' y1='128' x2='185.0' y2='162' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<line x1='525.0' y1='164' x2='525.0' y2='130' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<line x1='185.0' y1='238' x2='185.0' y2='272' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<line x1='525.0' y1='274' x2='525.0' y2='240' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<line x1='185.0' y1='370' x2='185.0' y2='404' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<line x1='525.0' y1='406' x2='525.0' y2='372' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<line x1='185.0' y1='480' x2='185.0' y2='514' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<line x1='525.0' y1='516' x2='525.0' y2='482' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<text x='30' y='620' font-size='13' fill='#57606A' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Blue: your requests to Lexware · Green: events from Lexware · Yellow: a person decides</text>
+<text x='740' y='84' font-size='14' font-weight='600' fill='#1F2328' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1. Online shop: order → invoice → payment</text>
+<rect x='740' y='96' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='815.0' y='114.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Find or create</text>
+<text x='815.0' y='131.10000000000002' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>contact</text>
+<rect x='912' y='96' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='987.0' y='123.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Finalized invoice</text>
+<line x1='892' y1='123.0' x2='908' y2='123.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1084' y='96' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='1159.0' y='123.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>PDF to the customer</text>
+<line x1='1064' y1='123.0' x2='1080' y2='123.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1256' y='96' width='150' height='54' rx='10' fill='#DDF0E3' stroke='#2E8B57' stroke-width='1'/>
+<text x='1331.0' y='114.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>payment.changed →</text>
+<text x='1331.0' y='131.10000000000002' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#14532D' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>order paid</text>
+<line x1='1236' y1='123.0' x2='1252' y2='123.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<text x='740' y='182' font-size='14' font-weight='600' fill='#1F2328' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2. Incoming supplier invoices</text>
+<rect x='740' y='194' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='815.0' y='212.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>PDF or XML from a</text>
+<text x='815.0' y='229.10000000000002' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>supplier</text>
+<rect x='912' y='194' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='987.0' y='221.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Upload to Lexware</text>
+<line x1='892' y1='221.0' x2='908' y2='221.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1084' y='194' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='1159.0' y='212.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Voucher in status</text>
+<text x='1159.0' y='229.10000000000002' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>“Zu prüfen”</text>
+<line x1='1064' y1='221.0' x2='1080' y2='221.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1256' y='194' width='150' height='54' rx='10' fill='#FFF3C4' stroke='#C9A227' stroke-width='1'/>
+<text x='1331.0' y='212.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#5C4500' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Decision: accountant</text>
+<text x='1331.0' y='229.10000000000002' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#5C4500' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>records the voucher</text>
+<line x1='1236' y1='221.0' x2='1252' y2='221.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<text x='740' y='280' font-size='14' font-weight='600' fill='#1F2328' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>3. Receivables and reminders</text>
+<rect x='740' y='292' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='815.0' y='319.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Daily job</text>
+<rect x='912' y='292' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='987.0' y='310.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Query overdue</text>
+<text x='987.0' y='327.09999999999997' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>invoices</text>
+<line x1='892' y1='319.0' x2='908' y2='319.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1084' y='292' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='1159.0' y='319.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Draft dunning letter</text>
+<line x1='1064' y1='319.0' x2='1080' y2='319.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1256' y='292' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='1331.0' y='310.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Summary for the</text>
+<text x='1331.0' y='327.09999999999997' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>owner</text>
+<line x1='1236' y1='319.0' x2='1252' y2='319.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<text x='740' y='378' font-size='14' font-weight='600' fill='#1F2328' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4. XRechnung for public-sector clients</text>
+<rect x='740' y='390' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='815.0' y='408.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Invoice with</text>
+<text x='815.0' y='425.09999999999997' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Leitweg-ID</text>
+<rect x='912' y='390' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='987.0' y='417.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Finalized in code</text>
+<line x1='892' y1='417.0' x2='908' y2='417.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1084' y='390' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='1159.0' y='417.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Download XML</text>
+<line x1='1064' y1='417.0' x2='1080' y2='417.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1256' y='390' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='1331.0' y='408.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Submit to the</text>
+<text x='1331.0' y='425.09999999999997' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>invoice portal</text>
+<line x1='1236' y1='417.0' x2='1252' y2='417.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<text x='740' y='476' font-size='14' font-weight='600' fill='#1F2328' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>5. SaaS: one Lexware account per customer</text>
+<rect x='740' y='488' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='815.0' y='506.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Customer key from</text>
+<text x='815.0' y='523.1' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>settings</text>
+<rect x='912' y='488' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='987.0' y='515.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Client factory</text>
+<line x1='892' y1='515.0' x2='908' y2='515.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1084' y='488' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='1159.0' y='506.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Own rate limit per</text>
+<text x='1159.0' y='523.1' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>key</text>
+<line x1='1064' y1='515.0' x2='1080' y2='515.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<text x='740' y='574' font-size='14' font-weight='600' fill='#1F2328' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>6. MCP: questions in plain language</text>
+<rect x='740' y='586' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='815.0' y='613.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>“Who owes me money?”</text>
+<rect x='912' y='586' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='987.0' y='604.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>List of overdue</text>
+<text x='987.0' y='621.1' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>invoices</text>
+<line x1='892' y1='613.0' x2='908' y2='613.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1084' y='586' width='150' height='54' rx='10' fill='#EEF0F2' stroke='#8A9099' stroke-width='1'/>
+<text x='1159.0' y='613.0' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#2C3138' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Invoice draft</text>
+<line x1='1064' y1='613.0' x2='1080' y2='613.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='1256' y='586' width='150' height='54' rx='10' fill='#FFF3C4' stroke='#C9A227' stroke-width='1'/>
+<text x='1331.0' y='604.9' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#5C4500' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Decision: a person</text>
+<text x='1331.0' y='621.1' text-anchor='middle' dominant-baseline='central' font-size='12' font-weight='400' fill='#5C4500' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>finalizes</text>
+<line x1='1236' y1='613.0' x2='1252' y2='613.0' stroke='#5B6470' stroke-width='1.5' marker-end='url(#a)'/>
+</svg>

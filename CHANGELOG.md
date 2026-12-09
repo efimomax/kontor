@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- README in German and Russian, architecture diagram in three languages
+- Security policy, contributing guide, issue templates, Dependabot
+
 ## 0.1.0-preview.1
 
 First preview. Verified against recorded API responses; not yet tested against a live Lexware Office account.

@@ -1,5 +1,7 @@
 # Kontor.Lexware
 
+**English** · [Deutsch](https://github.com/efimomax/kontor/blob/main/README.de.md) · [Русский](https://github.com/efimomax/kontor/blob/main/README.ru.md)
+
 Typed .NET client for the **Lexware Office Public API** (formerly lexoffice), with an ASP.NET Core webhook endpoint and an MCP server.
 
 [![CI](https://github.com/efimomax/kontor/actions/workflows/ci.yml/badge.svg)](https://github.com/efimomax/kontor/actions/workflows/ci.yml)
@@ -14,6 +16,10 @@ Typed .NET client for the **Lexware Office Public API** (formerly lexoffice), wi
 Targets .NET 8 and .NET 10. Uses the current gateway `https://api.lexware.io`.
 
 > Unofficial project. Not affiliated with, endorsed by or supported by Haufe-Lexware GmbH & Co. KG. "Lexware" is a trademark of its owner.
+
+## How it works
+
+![How Kontor.Lexware works: requests, webhooks and typical use cases](https://raw.githubusercontent.com/efimomax/kontor/main/docs/architecture.en.png)
 
 ## Why
 
@@ -105,7 +111,7 @@ var xml = await lexware.Invoices.DownloadXmlAsync(id);   // the legally valid e-
 ```csharp
 await using var pdf = File.OpenRead("eingangsrechnung.pdf");
 var upload = await lexware.Files.UploadVoucherAsync(pdf, "eingangsrechnung.pdf");
-// Lexware creates an unchecked bookkeeping voucher: upload.VoucherId
+// Lexware creates a voucher in status "Zu prüfen" (to review): upload.VoucherId
 ```
 
 ### Concurrent updates
@@ -236,10 +242,6 @@ dotnet pack -c Release -o artifacts
 
 - `Kontor.SevDesk` — the same approach for sevDesk
 - `Kontor.Accounting` — a shared abstraction over both, for software that has to support either accounting system
-
-## Deutsch (kurz)
-
-Inoffizieller .NET-Client für die Lexware Office Public API mit eingebauter Drosselung (2 Anfragen/Sekunde je API-Schlüssel), sicheren Wiederholungen, Webhook-Signaturprüfung, XRechnung-Download und einem MCP-Server, der Rechnungen nur als Entwurf anlegt. Lizenz: MIT.
 
 ## License
 
