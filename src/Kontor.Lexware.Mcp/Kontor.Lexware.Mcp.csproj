@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Description>MCP server for Lexware Office: look up contacts, vouchers, open invoices and payments, and prepare invoice drafts that a person finalizes in Lexware. Runs locally over stdio. Unofficial.</Description>
+    <PackageTags>$(PackageTags);mcp;model-context-protocol</PackageTags>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>kontor-lexware-mcp</ToolCommandName>
+    <PackageType>McpServer</PackageType>
+    <!-- Tool methods are discovered by attribute and must stay public instance members -->
+    <NoWarn>$(NoWarn);CA1822;CA2007</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+    <PackageReference Include="ModelContextProtocol" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Kontor.Lexware\Kontor.Lexware.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include=".mcp\server.json" Pack="true" PackagePath="/.mcp/" />
+  </ItemGroup>
+
+</Project>

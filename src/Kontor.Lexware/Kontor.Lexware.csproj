@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <RootNamespace>Kontor.Lexware</RootNamespace>
+    <Description>Typed .NET client for the Lexware Office Public API (formerly lexoffice): contacts, articles, invoices, credit notes, quotations, vouchers, files, payments and event subscriptions. Built-in rate limiting, retries, paging and webhook signature verification. Unofficial.</Description>
+    <IsAotCompatible>false</IsAotCompatible>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Http" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+    <PackageReference Include="System.Threading.RateLimiting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Kontor.Lexware.Tests" />
+  </ItemGroup>
+
+</Project>

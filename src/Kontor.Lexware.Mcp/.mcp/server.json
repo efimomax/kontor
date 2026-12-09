@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.efimomax/kontor-lexware-mcp",
+  "description": "Lexware Office: contacts, vouchers, open invoices, payments and invoice drafts.",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "nuget",
+      "identifier": "Kontor.Lexware.Mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "LEXWARE_API_KEY",
+          "description": "Lexware Office Public API key",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "LEXWARE_MCP_READONLY",
+          "description": "Set to true to disable all tools that create data",
+          "isRequired": false,
+          "format": "boolean"
+        },
+        {
+          "name": "LEXWARE_DOWNLOAD_DIR",
+          "description": "Folder where downloaded PDF/XML documents are saved",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

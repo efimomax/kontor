@@ -1,0 +1,55 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+
+[*.{json,yml,yaml,props,targets,csproj,slnx}]
+indent_size = 2
+
+[*.cs]
+csharp_style_namespace_declarations = file_scoped:warning
+csharp_style_var_for_built_in_types = true:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+dotnet_sort_system_directives_first = true
+
+# Library code: async methods take CancellationToken, ConfigureAwait is applied
+dotnet_diagnostic.CA2007.severity = warning
+# Not every public member needs to be localized
+dotnet_diagnostic.CA1303.severity = none
+# URIs as strings are fine for API paths
+dotnet_diagnostic.CA1054.severity = none
+dotnet_diagnostic.CA1055.severity = none
+dotnet_diagnostic.CA1056.severity = none
+# DTOs expose mutable collections for JSON binding
+dotnet_diagnostic.CA2227.severity = none
+dotnet_diagnostic.CA1002.severity = none
+# Nested types used for grouping models
+dotnet_diagnostic.CA1034.severity = none
+# Domain terms (e.g. "Voucher") collide with reserved words checks
+dotnet_diagnostic.CA1716.severity = none
+dotnet_diagnostic.CA1720.severity = none
+# Exceptions carry API-specific constructors
+dotnet_diagnostic.CA1032.severity = none
+# Value types used as string enums intentionally override equality via record struct
+dotnet_diagnostic.CA1036.severity = none
+# Logging via source generator is not used in a thin HTTP client
+dotnet_diagnostic.CA1848.severity = none
+
+[tests/**.cs]
+dotnet_diagnostic.CA2007.severity = none
+dotnet_diagnostic.CA1707.severity = none
+dotnet_diagnostic.CA1515.severity = none
+dotnet_diagnostic.CA1861.severity = none
+dotnet_diagnostic.CA2000.severity = none
+dotnet_diagnostic.CA5394.severity = none
+dotnet_diagnostic.CA1062.severity = none
+
+[samples/**.cs]
+dotnet_diagnostic.CA2007.severity = none
+dotnet_diagnostic.CA1303.severity = none
+dotnet_diagnostic.CA1515.severity = none
